@@ -1,4 +1,4 @@
-The [versioned requirements](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/requirements.md) are the reference for changes and regression checks.
+The [versioned requirements](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/requirements-and-verification.md) are the reference for changes and regression checks.
 
 | Area | Acceptance evidence |
 | --- | --- |
