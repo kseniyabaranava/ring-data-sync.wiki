@@ -1,22 +1,23 @@
 # Ring Data Sync
 
-Ring Data Sync imports Oura sleep, activity and readiness data into a Google Sheet you control. The repository and public demo use fictional data. Personal Oura records and credentials stay private.
+Ring Data Sync imports authorized Oura Ring readings into a Google Sheet you control. The demo uses Oura Sandbox rows and a separate fictional report dataset. Personal records and credentials stay in the owner's installation.
 
 ## Start here
 
-- [Project site and demo](https://kseniyabaranava.github.io/ring-data-sync/)
-- [Personal sync instructions for the current main branch](https://github.com/kseniyabaranava/ring-data-sync#personal-sync)
-- [How the current sync and reports work](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/wiki.md)
+- [Project site](https://kseniyabaranava.github.io/ring-data-sync/)
+- [Try the demo](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/setup.md#try-the-demo-in-a-separate-spreadsheet)
+- [Set up personal OAuth sync](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/setup.md)
+- [How the reports and Year tracker work](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/wiki.md)
 
-## Release candidate
+## Current release
 
-The candidate adds resumable Oura history, separate example and personal sources, report and chart refinements, and release checks. It is undergoing Google Sheets acceptance.
+[v0.1.0](https://github.com/kseniyabaranava/ring-data-sync/releases/tag/v0.1.0) includes five report views, a current-year tracker, scheduled polling, and optional private failure alerts. Clean setup, workbook upgrade, and a scheduled sync with the spreadsheet closed passed release acceptance. Full historical traversal was outside this release retest. Optional webhooks have a [separate setup](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/webhooks.md).
 
-- [Candidate owner setup](https://github.com/kseniyabaranava/ring-data-sync/blob/review/release-verification/docs/setup.md)
-- [Requirements and verification matrix](https://github.com/kseniyabaranava/ring-data-sync/blob/review/release-verification/docs/requirements-and-verification.md)
-- [Release checklist](https://github.com/kseniyabaranava/ring-data-sync/blob/review/release-verification/docs/release-checklist.md)
-- [Acceptance status and linked changes](https://github.com/kseniyabaranava/ring-data-sync/issues/33)
+- [Portfolio case](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/portfolio-case.md)
+- [Release acceptance and evidence](https://github.com/kseniyabaranava/ring-data-sync/issues/33)
+- [Requirements and verification matrix](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/requirements-and-verification.md)
+- [Release checklist](https://github.com/kseniyabaranava/ring-data-sync/blob/main/docs/release-checklist.md)
 
 ## Project work
 
-The [Oura roadmap](https://github.com/users/kseniyabaranava/projects/2) tracks features, tasks and bugs. Each pull request links to its primary issue. Release evidence records the tested commit, CI result and outstanding checks.
+The [Ring Data Sync roadmap](https://github.com/users/kseniyabaranava/projects/2) tracks features, tasks, and bugs. Release evidence records the tested commit, CI result, and remaining risks.
